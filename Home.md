@@ -18,7 +18,6 @@ _*Esse procedimento foi realizado em um computador rodando Windows 10._
 .\minishift.exe start --vm-driver virtualbox
 ```
 _Irá criar uma máquina virtual com 4GB, 2CPUs e 20GB em disco, então tenha pelo menos este recurso sobrando._
-![](https://github.com/dbulsing/nginx/blob/master/images/vm.PNG)
 
 **Caso apresentar erro ao criar o cluster, execute o seguinte procedimento no prompt de comando.**
 
